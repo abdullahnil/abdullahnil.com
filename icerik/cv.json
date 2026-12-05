@@ -1,0 +1,240 @@
+{
+  "tr": {
+    "unvan": "İzmir Demokrasi Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisi",
+    "konum": "İzmir, Türkiye",
+    "ozet": "Elektrik-Elektronik Mühendisliği öğrencisiyim. Gömülü sistemler, haberleşme ve elektronik ilgi alanlarım; okulda analog elektronik projeleri, boş zamanlarımda yapay zekâ destekli yazılım projeleri yapıyorum.",
+    "egitim": [
+      {
+        "zaman": "09/2024 – devam",
+        "konum": "İzmir",
+        "baslik": "Elektrik-Elektronik Mühendisliği",
+        "yer": "İzmir Demokrasi Üniversitesi"
+      }
+    ],
+    "deneyim": [
+      {
+        "zaman": "07/2026 – 08/2026",
+        "konum": "Manisa",
+        "baslik": "Beyaz Eşya Ar-Ge Yaz Stajı",
+        "yer": "Vestel Elektronik Sanayi ve Ticaret A.Ş. · Buzdolabı Elektronik Kart Yazılım Bölümü",
+        "aciklama": "Donanım-yazılım entegrasyonunu ve mikrodenetleyici çevre birimi yapılandırmalarını gözlemledim. [Staj raporu](/vestel)"
+      }
+    ],
+    "topluluklar": [
+      {
+        "zaman": "2026 – devam",
+        "baslik": "ESC Gözlemcisi · Pixel Team Gözlemci Ekibi",
+        "yer": "Pi Gençlik Derneği",
+        "aciklama": "Yurtdışındaki gönüllülerle aylık değerlendirme görüşmeleri; ekip için [PIYA Gözlemci Paneli](/projeler/piya-panel/) (yapay zekâ destekli)."
+      },
+      {
+        "zaman": "2026",
+        "baslik": "Web sitesi (gönüllü)",
+        "yer": "İDÜ IEEE Öğrenci Kolu",
+        "aciklama": "Kulüp sitesinin sunucusuz yeniden yapımı (yapay zekâ destekli)."
+      },
+      {
+        "zaman": "09/2024 – 08/2025",
+        "konum": "İzmir",
+        "baslik": "Yönetim Kurulu Üyesi",
+        "yer": "CIGRE NGN İDÜ Öğrenci Kolu",
+        "aciklama": "Teknik geziler ve sektör seminerleri dahil kulüp etkinliklerinin koordinasyonu."
+      }
+    ],
+    "projeler": [
+      {
+        "baslik": "Analog Elektronik Laboratuvar Projeleri",
+        "aciklama": "LM741 op-amp ile eviren ve toplayıcı yükselteç tasarımı ve analizi; Proteus benzetimleri ve gerçek ölçümlerle doğrulama; GW Instek dijital osiloskop ve sinyal üreteçleriyle doyma ve faz kayması analizi."
+      },
+      {
+        "baslik": "FM Radyo Alıcı Devresi",
+        "aciklama": "Ekip olarak tasarlayıp kurduğumuz FM alıcı; rapor yakında."
+      }
+    ],
+    "beceriler": [
+      {
+        "grup": "Yazılım ve simülasyon",
+        "ogeler": [
+          "Python",
+          "C",
+          "Git & GitHub",
+          "Proteus",
+          "Microsoft Office"
+        ],
+        "nerede": "Proteus: analog elektronik lab benzetimleri. Python ve Git: [projelerim](/projeler/)."
+      },
+      {
+        "grup": "Teknik kavramlar",
+        "ogeler": [
+          "Devre analizi",
+          "Op-amp devreleri",
+          "Lojik tasarım",
+          "Çoğullayıcı devreleri",
+          "Yarım ve tam toplayıcı"
+        ],
+        "nerede": "Op-amp: LM741 ile eviren ve toplayıcı yükselteç projeleri."
+      },
+      {
+        "grup": "Laboratuvar ekipmanları",
+        "ogeler": [
+          "Dijital osiloskop",
+          "Fonksiyon üreteci",
+          "DC güç kaynağı",
+          "Multimetre",
+          "Breadboard"
+        ],
+        "nerede": "Doyma ve faz kayması ölçümleri (GW Instek)."
+      },
+      {
+        "grup": "Gömülü sistemler",
+        "ogeler": [
+          "STM32 (giriş seviyesi)"
+        ],
+        "nerede": "Vestel stajında mikrodenetleyici çevre birimi yapılandırmalarını gözlemledim."
+      }
+    ],
+    "diller": [
+      {
+        "dil": "Türkçe",
+        "seviye": "Ana dil"
+      },
+      {
+        "dil": "İngilizce",
+        "seviye": "İleri"
+      },
+      {
+        "dil": "Arapça",
+        "seviye": "Başlangıç"
+      }
+    ],
+    "ilgi": [
+      "Havacılık",
+      "Fintek",
+      "Linux",
+      "Tüketici elektroniği",
+      "Haberleşme",
+      "Siber güvenlik",
+      "Elektrikli araçlar",
+      "Gömülü sistemler"
+    ]
+  },
+  "en": {
+    "unvan": "Student at Izmir Democracy University, Electrical and Electronics Engineering",
+    "konum": "Izmir, Türkiye",
+    "ozet": "Electrical and Electronics Engineering student. Interested in embedded systems, communication and electronics; I work on analog electronics projects at school and on AI-assisted software projects in my free time.",
+    "egitim": [
+      {
+        "zaman": "09/2024 – Present",
+        "konum": "Izmir",
+        "baslik": "Electrical and Electronics Engineering",
+        "yer": "Izmir Democracy University"
+      }
+    ],
+    "deneyim": [
+      {
+        "zaman": "07/2026 – 08/2026",
+        "konum": "Manisa",
+        "baslik": "White Goods R&D Summer Internship",
+        "yer": "Vestel Elektronik Sanayi ve Ticaret A.Ş. · Refrigerator Electronic Card Software Department",
+        "aciklama": "Observed hardware-software integration and microcontroller peripheral configurations. [Internship report](/vestel)"
+      }
+    ],
+    "topluluklar": [
+      {
+        "zaman": "2026 – Present",
+        "baslik": "ESC Observer · Pixel Team Observers",
+        "yer": "Pi Youth Association",
+        "aciklama": "Monthly evaluation calls with volunteers abroad; built the [PIYA Observer Panel](/en/projects/piya-panel/) for the team (AI-assisted)."
+      },
+      {
+        "zaman": "2026",
+        "baslik": "Website (volunteer)",
+        "yer": "IDU IEEE Student Branch",
+        "aciklama": "Serverless rebuild of the branch website (AI-assisted)."
+      },
+      {
+        "zaman": "09/2024 – 08/2025",
+        "konum": "Izmir",
+        "baslik": "Board Member",
+        "yer": "CIGRE NGN IDU Student Branch",
+        "aciklama": "Coordinated student club activities, including technical visits and industry seminars."
+      }
+    ],
+    "projeler": [
+      {
+        "baslik": "Analog Electronics Laboratory Projects",
+        "aciklama": "Designed and analyzed inverting and summing amplifiers using the LM741 op-amp; verified Proteus simulations with real-world measurements; analyzed signal saturation and phase shift with a GW Instek digital oscilloscope and signal generators."
+      },
+      {
+        "baslik": "FM Radio Receiver Circuit",
+        "aciklama": "An FM receiver we designed and built as a team; report coming soon."
+      }
+    ],
+    "beceriler": [
+      {
+        "grup": "Software & simulation",
+        "ogeler": [
+          "Python",
+          "C",
+          "Git & GitHub",
+          "Proteus",
+          "Microsoft Office"
+        ],
+        "nerede": "Proteus: analog electronics lab simulations. Python and Git: [my projects](/en/projects/)."
+      },
+      {
+        "grup": "Technical concepts",
+        "ogeler": [
+          "Circuit analysis",
+          "Op-amp circuits",
+          "Logic design",
+          "Multiplexer circuits",
+          "Half and full adder circuits"
+        ],
+        "nerede": "Op-amps: inverting and summing amplifier projects with the LM741."
+      },
+      {
+        "grup": "Lab equipment",
+        "ogeler": [
+          "Digital oscilloscope",
+          "Function generator",
+          "DC power supply",
+          "Multimeter",
+          "Breadboarding"
+        ],
+        "nerede": "Saturation and phase shift measurements (GW Instek)."
+      },
+      {
+        "grup": "Embedded systems",
+        "ogeler": [
+          "STM32 (entry level)"
+        ],
+        "nerede": "Observed microcontroller peripheral configurations during my Vestel internship."
+      }
+    ],
+    "diller": [
+      {
+        "dil": "Turkish",
+        "seviye": "Native"
+      },
+      {
+        "dil": "English",
+        "seviye": "Proficient"
+      },
+      {
+        "dil": "Arabic",
+        "seviye": "Basic"
+      }
+    ],
+    "ilgi": [
+      "Aviation",
+      "Fintech",
+      "Linux",
+      "Consumer electronics",
+      "Communication",
+      "Cyber security",
+      "Electric vehicles",
+      "Embedded systems"
+    ]
+  }
+}

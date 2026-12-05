@@ -1,0 +1,108 @@
+{
+  "ad": "Abdullah Nil",
+  "adres": "https://abdullahnil.com",
+  "kisa": "Elektrik-Elektronik Mühendisliği öğrencisi",
+  "baslik": "Kendi ihtiyaçlarım ve gönüllü olduğum topluluklar için yazılımlar geliştiriyorum.",
+  "giris": "İzmir Demokrasi Üniversitesi'nde Elektrik-Elektronik Mühendisliği okuyorum. Linux'ta kullandığım araçlardaki eksikleri ve gönüllü olduğum derneklerdeki elle yürüyen işleri küçük yazılımlarla çözmeye çalışıyorum.",
+  "aciklama": "Abdullah Nil — Elektrik-Elektronik Mühendisliği öğrencisi. Linux araçları (Drivux, Tunelux), bir dernek için gönüllü takip paneli ve statik web siteleri.",
+  "sayilar": [
+    [
+      "6 dk → 0,5 sn",
+      "Drivux'ta büyük bir Drive'ı tarama süresi"
+    ],
+    [
+      "164 gönüllü",
+      "PIYA Gözlemci Paneli'nde takip edilen"
+    ],
+    [
+      "Sunucusuz",
+      "Projelerin çoğu ücretsiz araçlarla çalışıyor"
+    ]
+  ],
+  "eposta": [
+    "abdullahnil",
+    "hotmail.com"
+  ],
+  "github": "abdullahnil",
+  "linkedin": "https://www.linkedin.com/in/abdullahnil",
+  "x": "https://x.com/nilistatic",
+  "eski_site": "https://eski.abdullahnil.com",
+  "gizli_repolar": [
+    "abdullahnil.com",
+    "drivux",
+    "tunelux",
+    "idu-ieee-web",
+    "esc-gorusme"
+  ],
+  "indeksle": true,
+  "yz_not": "Projelerimi yapay zekâ destekli geliştiriyorum. Sorunu tanımlamak, ne istediğime karar vermek, her adımı denemek ve hataları bulmak bende; kodun önemli bir kısmını yapay zekâ asistanı Claude ile birlikte yazıyorum.",
+  "sosyal": [
+    {
+      "ad": "GitHub",
+      "alt": "Kodlarım",
+      "adres": "https://github.com/abdullahnil",
+      "simge": "github",
+      "alt_en": "My code"
+    },
+    {
+      "ad": "LinkedIn",
+      "alt": "Profesyonel profil",
+      "adres": "https://www.linkedin.com/in/abdullahnil",
+      "simge": "linkedin",
+      "alt_en": "Professional profile"
+    },
+    {
+      "ad": "X",
+      "alt": "@nilistatic",
+      "adres": "https://x.com/nilistatic",
+      "simge": "x",
+      "alt_en": "@nilistatic"
+    },
+    {
+      "ad": "Instagram",
+      "alt": "@abdullahnil04",
+      "adres": "https://www.instagram.com/abdullahnil04",
+      "simge": "instagram",
+      "alt_en": "@abdullahnil04"
+    },
+    {
+      "ad": "YouTube Music",
+      "alt": "Müzik arşivim",
+      "adres": "https://music.youtube.com/@nilistatic",
+      "simge": "muzik",
+      "alt_en": "My music archive"
+    }
+  ],
+  "medya": [
+    {
+      "ad": "nil Archive",
+      "alt": "Belgesel odaklı YouTube arşivim",
+      "adres": "https://www.youtube.com/@nil.archive747",
+      "simge": "youtube",
+      "alt_en": "My documentary-focused YouTube archive"
+    }
+  ],
+  "hakkimda_ozet": "İzmir Demokrasi Üniversitesi'nde Elektrik-Elektronik Mühendisliği okuyorum. Gömülü sistemler, haberleşme ve elektronik ilgimi en çok çeken alanlar; 2026 yazında Vestel'in buzdolabı elektronik kartı yazılım bölümünde staj yaptım.",
+  "en": {
+    "kisa": "Electrical and Electronics Engineering student",
+    "baslik": "I build software for my own needs and for the communities I volunteer in.",
+    "giris": "I study Electrical and Electronics Engineering at Izmir Democracy University. I try to fix the gaps in the tools I use on Linux and the manual work in the associations I volunteer for with small pieces of software.",
+    "aciklama": "Abdullah Nil — Electrical and Electronics Engineering student. Linux tools (Drivux, Tunelux), a volunteer tracking panel for an association, and static websites.",
+    "sayilar": [
+      [
+        "6 min → 0.5 s",
+        "Time to scan a large Drive in Drivux"
+      ],
+      [
+        "164 volunteers",
+        "Tracked in the PIYA Observer Panel"
+      ],
+      [
+        "Serverless",
+        "Most projects run on free tools"
+      ]
+    ],
+    "yz_not": "I build my projects with AI assistance. Defining the problem, deciding what I want, trying every step and finding the bugs is on me; a large part of the code is written together with the AI assistant Claude.",
+    "hakkimda_ozet": "I study Electrical and Electronics Engineering at Izmir Democracy University. Embedded systems, communication and electronics interest me the most; in summer 2026 I did an internship at Vestel's refrigerator electronic card software department."
+  }
+}
