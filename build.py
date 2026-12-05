@@ -302,8 +302,10 @@ def simge(ad: str, boyut: int = 18) -> str:
 
 YAZI_VAR = {d: bool(yazilari_oku(d)) for d in DILLER}
 # Logo (statik/gorsel/an-logo.svg): sayfaya gömülür ki metin rengini alsın (açık/koyu tema)
+# Üst bar için kutu harflere göre kırpılır (harfler 800'lük kutunun ortasında, yaklaşık 127–673 × 267–533)
 LOGO = (KOK / "statik" / "gorsel" / "an-logo.svg").read_text(encoding="utf-8").strip().replace(
-    '<svg ', '<svg class="logo-svg" width="34" height="34" aria-hidden="true" focusable="false" ', 1)
+    'viewBox="0 0 800 800"', 'viewBox="117 257 566 286"', 1).replace(
+    '<svg ', '<svg class="logo-svg" width="40" height="20" aria-hidden="true" focusable="false" ', 1)
 
 
 def menu_ogeleri(dil: str) -> list[tuple[str, str]]:
