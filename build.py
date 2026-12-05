@@ -301,6 +301,9 @@ def simge(ad: str, boyut: int = 18) -> str:
 
 
 YAZI_VAR = {d: bool(yazilari_oku(d)) for d in DILLER}
+# Logo (statik/gorsel/an-logo.svg): sayfaya gömülür ki metin rengini alsın (açık/koyu tema)
+LOGO = (KOK / "statik" / "gorsel" / "an-logo.svg").read_text(encoding="utf-8").strip().replace(
+    '<svg ', '<svg class="logo-svg" width="34" height="34" aria-hidden="true" focusable="false" ', 1)
 
 
 def menu_ogeleri(dil: str) -> list[tuple[str, str]]:
@@ -349,6 +352,7 @@ def sayfa(dil: str, yol: str, karsilik: str, baslik: str, govde: str, aciklama: 
 <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/gorsel/apple-touch-icon.png">
 {rss}
 <link rel="stylesheet" href="/site.css?v={VARLIK_SURUMU}">
 <script src="/tema.js?v={VARLIK_SURUMU}"></script>
@@ -357,7 +361,7 @@ def sayfa(dil: str, yol: str, karsilik: str, baslik: str, govde: str, aciklama: 
 <a class="atla" href="#icerik">{u['atla']}</a>
 <header class="ust">
   <div class="kap ust-ic">
-    <a class="marka" href="{YOL['ana'][dil]}"><img class="avatar" src="/gorsel/an-kucuk.webp" alt="" width="32" height="32"><span>{e(ad)}</span></a>
+    <a class="marka" href="{YOL['ana'][dil]}">{LOGO}<span>{e(ad)}</span></a>
     <nav class="menu" id="menu" aria-label="{u['menu']}">{menu}</nav>
     <div class="ust-dugmeler">
       <a class="dil-dugme" href="{e(karsilik or YOL['ana'][diger_dil])}" hreflang="{diger_dil}" lang="{diger_dil}" title="{u['dil']}">{diger_dil.upper()}</a>

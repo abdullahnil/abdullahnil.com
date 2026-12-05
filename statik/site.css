@@ -289,3 +289,7 @@ h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); margin: 0; }
   .cv-ozet, .cv-ilgi { color: #333; padding-bottom: 0; }
   .dil-dugme { display: none; }
 }
+
+/* logo */
+.logo-svg { width: 34px; height: 34px; color: var(--fg); flex: none; }
+.marka:hover .logo-svg { color: var(--ac); }
