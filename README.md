@@ -79,12 +79,14 @@ CV sayfası yazdırılınca (PDF olarak kaydet) sade bir özgeçmiş olur.
 `/cv` sitenin kendi CV sayfasıdır. Site ana alan adına (abdullahnil.com) taşınınca Cloudflare panelindeki eski
 **Rules → Redirect Rules** kayıtları (`/vestel`, `/cv`) silinmeli; yoksa önce onlar çalışır.
 
-## Cloudflare Pages
+## Cloudflare
 
-Framework preset: None · Build command: `python3 build.py` · Output directory: `_site`.
+Site, Cloudflare'de **Workers** projesi (`abdullahnilcom`) olarak yayınlanıyor; depo `main` dalına her gönderimde:
 
-## Deneme modu
+| Ayar | Değer |
+|---|---|
+| Build command | `python3 build.py` |
+| Deploy command | `npx wrangler deploy` |
+| Root directory | `/` |
 
-`icerik/site.json` içindeki `"indeksle": false` arama motorlarını uzak tutar (`noindex` + `robots.txt`).
-
-Önceki site: https://eski.abdullahnil.com (depo: `abdullahnil/eski.abdullahnil.com`).
+`wrangler.jsonc` hangi klasörün (`_site`) yayınlanacağını söyler; `_headers` ve `_redirects` uygulanır.
