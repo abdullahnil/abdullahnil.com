@@ -363,7 +363,7 @@ def sayfa(dil: str, yol: str, karsilik: str, baslik: str, govde: str, aciklama: 
 <a class="atla" href="#icerik">{u['atla']}</a>
 <header class="ust">
   <div class="kap ust-ic">
-    <a class="marka" href="{YOL['ana'][dil]}">{LOGO}<span>{e(ad)}</span></a>
+    <a class="marka" href="{YOL['ana'][dil]}"><img class="avatar" src="/gorsel/an-kucuk.webp" alt="" width="32" height="32"><span>{e(ad)}</span></a>
     <nav class="menu" id="menu" aria-label="{u['menu']}">{menu}</nav>
     <div class="ust-dugmeler">
       <a class="dil-dugme" href="{e(karsilik or YOL['ana'][diger_dil])}" hreflang="{diger_dil}" lang="{diger_dil}" title="{u['dil']}">{diger_dil.upper()}</a>
