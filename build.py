@@ -51,7 +51,7 @@ UI = {
         "atla": "İçeriğe geç", "menu": "Ana menü", "tema": "Açık/koyu tema", "menu_ac": "Menü", "dil": "English",
         "ana": "Ana sayfa", "projeler": "Projeler", "hakkimda": "Hakkımda", "cv": "CV", "iletisim": "İletişim",
         "yazilar": "Yazılar", "kullandiklarim": "Kullandıklarım", "tumu": "Tümü", "geri_projeler": "← Projeler",
-        "site_ac": "Siteyi aç", "kaynak": "Kaynak kodu", "rolum": "Benim rolüm", "yz_nasil": "Yapay zekâyla nasıl çalışıyorum?",
+        "site_ac": "Siteyi aç", "kaynak": "Kaynak kodu", "belge": "Raporu indir (PDF)", "rolum": "Benim rolüm", "yz_nasil": "Yapay zekâyla nasıl çalışıyorum?",
         "nasil": "Nasıl geliştiriyorum?", "ayrintilar": "Ayrıntılar", "takip": "Beni takip et", "medya": "Medya",
         "eposta": "E-posta", "mesaj": "Bir mesaj gönder", "diger_projeler": "Diğer projeler",
         "github_diger": "GitHub'daki diğer projeler", "yukleniyor": "Yükleniyor…", "github_gor": "GitHub profilinde gör →",
@@ -70,7 +70,7 @@ UI = {
         "atla": "Skip to content", "menu": "Main menu", "tema": "Light/dark theme", "menu_ac": "Menu", "dil": "Türkçe",
         "ana": "Home", "projeler": "Projects", "hakkimda": "About", "cv": "CV", "iletisim": "Contact",
         "yazilar": "Writing", "kullandiklarim": "Uses", "tumu": "All", "geri_projeler": "← Projects",
-        "site_ac": "Open site", "kaynak": "Source code", "rolum": "My role", "yz_nasil": "How I work with AI",
+        "site_ac": "Open site", "kaynak": "Source code", "belge": "Download report (PDF)", "rolum": "My role", "yz_nasil": "How I work with AI",
         "nasil": "How I build things", "ayrintilar": "Details", "takip": "Follow me", "medya": "Media",
         "eposta": "Email", "mesaj": "Send a message", "diger_projeler": "More projects",
         "github_diger": "Other projects on GitHub", "yukleniyor": "Loading…", "github_gor": "See my GitHub profile →",
@@ -246,7 +246,7 @@ def projeleri_oku(dil: str) -> list[dict]:
             continue   # dil dosyaları ayrıca okunur
         b, govde = ust_bilgili(dil_dosyasi(klasor, yol.stem, dil))
         tr, _ = ust_bilgili(yol)
-        for ortak in ("kapak", "sira", "one_cikan", "site", "kaynak", "durum", "yil"):
+        for ortak in ("kapak", "sira", "one_cikan", "site", "kaynak", "belge", "durum", "yil"):
             b.setdefault(ortak, tr.get(ortak, ""))
         b["kisa_ad"] = yol.stem
         b["govde"] = govde
@@ -286,6 +286,7 @@ SIMGE = {
     "rss": '<path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/>',
     "ok": '<path d="M5 12h14M13 6l6 6-6 6"/>',
     "dis": '<path d="M7 17 17 7M8 7h9v9"/>',
+    "indir": '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
     "gunes": '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
     "ay": '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
     "menu": '<path d="M4 7h16M4 12h16M4 17h16"/>',
@@ -529,6 +530,8 @@ def proje_sayfasi(dil, p, projeler) -> str:
     for anahtar, ad in (("site", u["site_ac"]), ("kaynak", u["kaynak"])):
         if p.get(anahtar):
             baglantilar.append(f'<a class="dugme{" ana" if anahtar == "site" else ""}" href="{e(p[anahtar])}" target="_blank" rel="noopener">{ad} {simge("dis", 16)}</a>')
+    if p.get("belge"):
+        baglantilar.append(f'<a class="dugme{"" if p.get("site") else " ana"}" href="/belge/{e(p["belge"])}" download>{u["belge"]} {simge("indir", 16)}</a>')
     if p.get("not"):
         baglantilar.append(f'<span class="kucuk">{e(p["not"])}</span>')
     sira = [x for x in projeler if x["kisa_ad"] != p["kisa_ad"] and x.get("durum") != "yakinda"][:2]

@@ -48,7 +48,7 @@
       },
       {
         "baslik": "FM Radyo Alıcı Devresi",
-        "aciklama": "Ekip olarak tasarlayıp kurduğumuz FM alıcı; rapor yakında."
+        "aciklama": "Tek transistörlü (S9018) süper-rejeneratif FM alıcı; KiCad'de tek katlı PCB tasarımı, toner transfer ve kimyasal aşındırmayla evde üretim. Tasarımda yer aldım, proje raporunu hazırladım. [Proje sayfası](/projeler/fm-radyo/)."
       }
     ],
     "beceriler": [
@@ -167,7 +167,7 @@
       },
       {
         "baslik": "FM Radio Receiver Circuit",
-        "aciklama": "An FM receiver we designed and built as a team; report coming soon."
+        "aciklama": "Single-transistor (S9018) super-regenerative FM receiver; single-sided PCB designed in KiCad and made at home with toner transfer and chemical etching. I worked on the design and wrote the project report. [Project page](/en/projects/fm-radyo/)."
       }
     ],
     "beceriler": [
