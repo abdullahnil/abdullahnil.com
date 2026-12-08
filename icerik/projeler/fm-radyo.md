@@ -8,7 +8,7 @@ etiketler: Analog elektronik, RF, KiCad, Proteus, PCB üretimi
 kapak: fm-radyo-kapak.webp
 belge: fm-radyo-rapor.pdf
 sira: 3
-rol: Tasarım aşamasında ekiple birlikte çalıştım; proje dokümantasyonunu ve raporu ben hazırladım. Teknik planlamayı Batuhan Albay, üretim ve lehimi Merve Nur Edikli üstlendi.
+rol: Tasarım aşamasında ekiple birlikte çalıştım; proje dokümantasyonunu ve raporu ben hazırladım. Teknik planlamayı ve lehimi Batuhan Albay, kartın üretimini Merve Nur Edikli üstlendi.
 ---
 ## Amaç
 

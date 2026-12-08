@@ -4,7 +4,7 @@ ozet: A single-transistor super-regenerative FM receiver. We designed the schema
 sonuc: The circuit that failed on a breadboard received FM radio on a homemade PCB
 tur: Electronics · Analog Electronics II project
 etiketler: Analog electronics, RF, KiCad, Proteus, PCB fabrication
-rol: I worked on the design with the team and prepared the project documentation and the report. Batuhan Albay led the technical planning; Merve Nur Edikli handled fabrication and soldering.
+rol: I worked on the design with the team and prepared the project documentation and the report. Batuhan Albay led the technical planning and did the soldering; Merve Nur Edikli handled the board fabrication.
 ---
 ## Goal
 
