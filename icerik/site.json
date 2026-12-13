@@ -32,7 +32,8 @@
     "drivux",
     "tunelux",
     "idu-ieee-web",
-    "esc-gorusme"
+    "esc-gorusme",
+    "fedora-post-install"
   ],
   "indeksle": true,
   "yz_not": "Projelerimi yapay zekâ destekli geliştiriyorum. Sorunu tanımlamak, ne istediğime karar vermek, her adımı denemek ve hataları bulmak bende; kodun önemli bir kısmını yapay zekâ asistanı Claude ile birlikte yazıyorum.",

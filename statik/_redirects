@@ -1,3 +1,8 @@
 # Cloudflare Pages yönlendirmeleri (eski sitedeki Redirect Rules'un yerine)
 /vestel   https://drive.google.com/file/d/1WMTe1oRHNiLxDz11EzWMxDXwyPFCVKxi/view?usp=sharing   302
 /cv-pdf   https://drive.google.com/drive/folders/15-rBzMGDIMlF9Dzj6wZoK6O5y9jkcOEw?usp=sharing   302
+# Projelerden kaldırılan sayfalar
+/projeler/mustafanil/      /projeler/      301
+/projeler/esc-randevu/     /projeler/      301
+/en/projects/mustafanil/   /en/projects/   301
+/en/projects/esc-randevu/  /en/projects/   301
