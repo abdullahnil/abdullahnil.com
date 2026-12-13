@@ -75,6 +75,13 @@
   ],
   "medya": [
     {
+      "ad": "nilHub",
+      "alt": "İzleme seçkim: belgeseller, programlar, dersler",
+      "adres": "https://nilhub.net",
+      "simge": "izle",
+      "alt_en": "My watch list: documentaries, shows and lessons"
+    },
+    {
       "ad": "nil Archive",
       "alt": "Belgesel odaklı YouTube arşivim",
       "adres": "https://www.youtube.com/@nil.archive747",
