@@ -4,7 +4,7 @@ ozet: A Chrome, Brave and Firefox extension that turns the browser's new tab int
 sonuc: The day's plan at a glance in every new tab; no data leaves the device
 tur: Browser extension · Open source
 etiketler: JavaScript, Chrome Extension (MV3), Firefox, Open-Meteo, Diyanet API
-rol: I decided what goes on the panel, where and how, and the design; I tested every release in daily use. Most of the code was written together with Claude.
+rol: I decided what goes on the panel, where and how, and the design; I tested every release in daily use. Most of the code was written together with Gemini.
 ---
 ## Problem
 

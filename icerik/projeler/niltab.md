@@ -9,7 +9,7 @@ kapak: niltab-ana.webp
 sira: 7
 site: https://niltab.abdullahnil.com
 kaynak: https://github.com/abdullahnil/NilTab
-rol: Panelde neyin, nerede, nasıl duracağına ve tasarıma ben karar verdim; her sürümü günlük kullanımımda denedim. Kodun büyük kısmı Claude ile birlikte yazıldı.
+rol: Panelde neyin, nerede, nasıl duracağına ve tasarıma ben karar verdim; her sürümü günlük kullanımımda denedim. Kodun büyük kısmı Gemini ile birlikte yazıldı.
 ---
 ## Sorun
 
