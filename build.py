@@ -632,9 +632,11 @@ def cv_sayfasi(dil, projeler) -> str:
 </div>""" for k in liste_)
 
     elle = "".join(f"<li><strong>{e(p['baslik'])}</strong> — {satir_ici(p['aciklama'])}</li>" for p in cv["projeler"])
+    # Elle yazılan bir kalem proje sayfasına zaten bağlanıyorsa o proje ikinci kez listelenmez
+    elle_metin = " ".join(p["aciklama"] for p in cv["projeler"])
     site_projeleri = "".join(
         f'<li><a href="{proje_adresi(p, dil)}"><strong>{e(p["baslik"])}</strong></a> — {e(p["ozet"])}</li>'
-        for p in projeler if p.get("durum") != "yakinda")
+        for p in projeler if p.get("durum") != "yakinda" and f"({proje_adresi(p, dil)})" not in elle_metin)
     beceriler = "".join(f'<div class="cv-beceri"><h3>{e(g["grup"])}</h3><p>{e(", ".join(g["ogeler"]))}</p></div>' for g in cv["beceriler"])
     diller = "".join(f'<div class="cv-beceri"><h3>{e(d["dil"])}</h3><p>{e(d["seviye"])}</p></div>' for d in cv["diller"])
     linkedin = SITE["sosyal"][1]["adres"].replace("https://www.", "").replace("https://", "")
