@@ -6,7 +6,7 @@ tur: Komut satırı aracı · Açık kaynak
 yil: 2026
 etiketler: Bash, Fedora, DNF5, Btrfs, NVIDIA, GNOME
 kapak: fedora-post-install.webp
-sira: 7
+sira: 8
 kaynak: https://github.com/abdullahnil/fedora-post-install
 rol: Adımlar kendi kurulumlarımdan çıktı: hangi ayarların, uygulamaların ve önlemlerin gerektiğine ben karar verdim ve betiği kendi bilgisayarımda denedim. Kodun büyük kısmı Claude ile birlikte yazıldı.
 ---

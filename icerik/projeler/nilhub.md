@@ -30,6 +30,13 @@ hatırlamak ayrı ayrı uğraştırıyordu.
 
 ![Seri oynatıcı](nilhub-oynatici.webp "Bir seri: bölüm listesi, sıradaki bölüme otomatik geçiş")
 
+## nilAkademi: belgesellerle İngilizce
+
+nilHub'ın içindeki küçük bir dil öğrenme bölümü ([akademi.nilhub.net](https://akademi.nilhub.net)). Her ders tam bir
+belgesel: konuşulan her cümle İngilizce ve Türkçe olarak videoyla birlikte akıyor, önemli kalıplar söylendiği anda
+anlamı ve notuyla bir kartta açılıyor. Türkçe satır bulanıklaştırılıp yalnızca takılınca açılabiliyor; ders sonunda
+kartlar çevrilerek tekrar ediliyor ve bir PDF kitapçık var. Kâr amacı gütmüyor; görüntülerin hakları sahiplerinde.
+
 ## Nasıl çalışıyor?
 
 Kendi sunucumda, bağımlılığı olmayan tek bir Node.js uygulaması olarak çalışıyor. Uygulama yalnızca sunucunun içinden

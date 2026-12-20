@@ -33,7 +33,9 @@
     "tunelux",
     "idu-ieee-web",
     "esc-gorusme",
-    "fedora-post-install"
+    "fedora-post-install",
+    "niltab",
+    "niltab-tv"
   ],
   "indeksle": true,
   "yz_not": "Projelerimi yapay zekâ destekli geliştiriyorum. Sorunu tanımlamak, ne istediğime karar vermek, her adımı denemek ve hataları bulmak bende; kodun önemli bir kısmını yapay zekâ asistanı Claude ile birlikte yazıyorum.",

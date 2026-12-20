@@ -27,6 +27,14 @@ chores.
 
 ![Series player](nilhub-oynatici.webp "A series: episode list, next episode starts automatically")
 
+## nilAkademi: English through documentaries
+
+A small language-learning section inside nilHub ([akademi.nilhub.net](https://akademi.nilhub.net)). Each lesson is a
+full documentary: every spoken sentence scrolls with the video in English and Turkish, and key phrases open on a card
+with their meaning and a note the moment they are said. The Turkish line can be blurred and revealed only when needed;
+at the end you review by flipping the cards, and there is a PDF booklet. It is non-profit; footage rights belong to
+their owners.
+
 ## How it works
 
 It runs on my own server as a single Node.js app with no dependencies. The app is only reachable from inside the
