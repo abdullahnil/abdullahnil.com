@@ -59,7 +59,7 @@ UI = {
         "projeler_giris": "Her biri kendi ihtiyacımdan, okulumdan ya da gönüllü olduğum bir topluluğun ihtiyacından çıktı. Yazılım projelerini <a href=\"/yapay-zeka/\">yapay zekâ destekli</a> geliştiriyorum; sayfalarında sorunu, projenin ne yaptığını ve benim rolümü anlattım.",
         "hakkimda_kisa": "Hakkımda", "hakkimda_devam": "Devamı",
         "yz_alt": "Projelerimi yapay zekâ destekli geliştiriyorum:", "nasil_kisa": "nasıl?",
-        "eski_site": "Eski site", "statik": "Bu site statik; çerez ya da izleme yok.",
+        "eski_site": "Eski site", "harita": "İnternet haritam", "statik": "Bu site statik; çerez ya da izleme yok.",
         "bulunamadi_bas": "Bu sayfa yok.", "bulunamadi_giris": "Adres değişmiş ya da yanlış yazılmış olabilir.",
         "pdf": "PDF olarak kaydet", "egitim": "Eğitim", "deneyim": "Deneyim", "topluluklar": "Topluluklar ve gönüllülük",
         "cv_projeler": "Projeler", "beceriler": "Beceriler", "diller": "Diller", "ilgi": "İlgi alanları",
@@ -78,7 +78,7 @@ UI = {
         "projeler_giris": "Each one came from my own needs, my studies or a community I volunteer for. I build the software projects <a href=\"/en/ai/\">with AI assistance</a>; each page explains the problem, what the project does and my role.",
         "hakkimda_kisa": "About me", "hakkimda_devam": "More",
         "yz_alt": "I build my projects with AI assistance:", "nasil_kisa": "how?",
-        "eski_site": "Old site", "statik": "This site is static: no cookies, no tracking.",
+        "eski_site": "Old site", "harita": "My web map", "statik": "This site is static: no cookies, no tracking.",
         "bulunamadi_bas": "This page doesn't exist.", "bulunamadi_giris": "The address may have changed or been mistyped.",
         "pdf": "Save as PDF", "egitim": "Education", "deneyim": "Experience", "topluluklar": "Organisations and volunteering",
         "cv_projeler": "Projects", "beceriler": "Skills", "diller": "Languages", "ilgi": "Interests",
@@ -386,7 +386,7 @@ def sayfa(dil: str, yol: str, karsilik: str, baslik: str, govde: str, aciklama: 
       {f'<a href="{"/en" if dil == "en" else ""}/rss.xml">{simge("rss")} RSS</a>' if YAZI_VAR[dil] else ''}
     </div>
     <p class="kucuk">{u['yz_alt']} <a href="{YOL['yapay-zeka'][dil]}">{u['nasil_kisa']}</a></p>
-    <p class="kucuk">© {dt.date.today().year} {e(ad)} · <a href="{YOL['kullandiklarim'][dil]}">{u['kullandiklarim']}</a> · <a href="{e(SITE['eski_site'])}">{u['eski_site']}</a> · {u['statik']}</p>
+    <p class="kucuk">© {dt.date.today().year} {e(ad)} · <a href="{YOL['kullandiklarim'][dil]}">{u['kullandiklarim']}</a> · <a href="{e(SITE['eski_site'])}">{u['eski_site']}</a> · <a href="{e(SITE['harita'])}">{u['harita']}</a> · {u['statik']}</p>
   </div>
 </footer>
 <script src="/site.js?v={VARLIK_SURUMU}" defer></script>
